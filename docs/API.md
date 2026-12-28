@@ -44,7 +44,7 @@ Ranks **the signed-in user**. Body: `{ "username": "<their GitHub login>" }`. He
 | 403 | `token_mismatch` | The token belongs to a different GitHub account than `username` |
 | 400 | `invalid_username` | Bad login |
 | 404 | `not_found` | GitHub has no such user (organizations included) |
-| 429 | `user_limit` | This account already checked 3 times in 24 h (`Retry-After`) |
+| 429 | `user_limit` | This account already had 3 successful checks in 24 h (`Retry-After`) |
 | 429 | `ip_blocked` | More than 10 checks in 10 min or 30 in 24 h from one IP: blocked for 24 h (`Retry-After`) |
 | 503 | `github_unavailable` / `not_configured` | GitHub failing, or no `DATABASE_URL` in production |
 
