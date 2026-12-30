@@ -253,7 +253,7 @@
 .score-breakdown__part em {
   font-style: normal;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--brand-text);
 }
 .profile-note {
   margin-top: 0.9rem;
@@ -611,7 +611,7 @@ html[data-theme="dark"] .contribution-graph-img,
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--brand-text);
   background: var(--accent-soft);
 }
 .repo-meta-row {
@@ -659,7 +659,7 @@ html[data-theme="dark"] .contribution-graph-img,
 }
 .repo-page-btn:hover {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--brand-text);
 }
 .repo-page-btn--secondary {
   color: var(--text-muted);

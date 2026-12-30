@@ -158,7 +158,7 @@ html[data-theme="light"] .pdf-preview-sheet {
 
 .pdf-preview-btn:hover:not(:disabled) {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--brand-text);
 }
 
 .pdf-preview-btn:disabled {
